@@ -1,0 +1,18 @@
+img {
+    border-radius: 25px;
+}
+
+body {
+    background-color: aqua;
+font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.wrapp {
+    text-align: center;
+    background-color: black;
+    width: 500px;
+    border-radius: 25px;
+    margin-left: 30%;
+    color: white;
+    height: 410px;
+}
